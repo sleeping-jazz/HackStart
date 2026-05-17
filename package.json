@@ -1,0 +1,12 @@
+{
+  "name": "hackathon-backend-starter",
+  "version": "1.0.0",
+  "description": "A lightweight hackathon-ready backend API starter.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
